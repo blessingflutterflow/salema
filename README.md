@@ -1,4 +1,4 @@
-# sift_app
+# salmea
 
 A new Flutter project.
 
